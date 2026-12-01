@@ -1,4 +1,4 @@
-# EU Cosmetics Safety Gate: a risk monitor
+# A regulatory early-warning monitor, tested on EU product-safety data
 
 Excel · Power Query · Power BI · DAX | Eshwar Arunkumar Vimala
 
